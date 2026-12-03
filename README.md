@@ -28,7 +28,7 @@ Choose a thumbnail to open the corresponding video on YouTube.
 
 ## Roadie bot app and Roadie driver bot
 
-Drivers searching for a **Roadie bot app** or **Roadie driver bot** are often looking for ways to keep track of delivery opportunities and evaluate whether an offer fits their schedule. The official Roadie Driver app is the source to use for account access, available offers, and current platform rules.
+Drivers searching for a **Roadie bot app** or **Roadie driver bot** are often looking for ways to keep track of delivery opportunities and evaluate whether an offer fits their schedule.
 
 ## Roadie XD bot and Roadie gig bot
 
