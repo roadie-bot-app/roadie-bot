@@ -6,7 +6,7 @@ Searching for a **roadie bot**, **roadie bot app**, or **roadie driver bot**? Th
 
 ## What is a Roadie bot?
 
-“Roadie bot” is a broad search term for third-party software that claims to monitor available delivery gigs and help drivers find offers matching preferences such as pay, distance, or service area. Some products advertise automatic offer submission; availability and results depend on the specific product and are not guaranteed.
+“Roadie bot” is a broad search term for third-party software that claims to monitor available delivery gigs and help drivers find offers matching preferences such as pay, distance, or service area.
 
 For current product details from the provider, visit [Roadie Bot](https://botgrabber.com/roadie-bot).
 
