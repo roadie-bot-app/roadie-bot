@@ -8,8 +8,6 @@ Searching for a **roadie bot**, **roadie bot app**, or **roadie driver bot**? Th
 
 “Roadie bot” is a broad search term for third-party software that claims to monitor available delivery gigs and help drivers find offers matching preferences such as pay, distance, or service area. Some products advertise automatic offer submission; availability and results depend on the specific product and are not guaranteed.
 
-Before using any roadie gig bot, check Roadie’s current terms and policies. Automated access or offer submission may be prohibited and could put an account at risk. Never share your Roadie password with an untrusted service or use location spoofing.
-
 For current product details from the provider, visit [Roadie Bot](https://botgrabber.com/roadie-bot).
 
 ## Related Roadie bot videos
