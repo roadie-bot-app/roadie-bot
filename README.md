@@ -10,7 +10,7 @@ Searching for a **roadie bot**, **roadie bot app**, or **roadie driver bot**? Th
 
 Before using any roadie gig bot, check Roadie’s current terms and policies. Automated access or offer submission may be prohibited and could put an account at risk. Never share your Roadie password with an untrusted service or use location spoofing.
 
-For current product details from the provider, visit [BotGrabber's Roadie Bot page](https://botgrabber.com/roadie-bot). BotGrabber is a third-party service and is not affiliated with Roadie.
+For current product details from the provider, visit [Roadie Bot](https://botgrabber.com/roadie-bot). Bot Grabber is a third-party service and is not affiliated with Roadie.
 
 ## Related Roadie bot videos
 
