@@ -67,9 +67,3 @@ No. No tool can guarantee that an offer will be available, accepted, completed, 
 ### Is a RoadieXD bot different from a Roadie gig bot?
 
 These are search phrases used for tools marketed around RoadieXD or Roadie offers. The names alone do not verify a product’s features, approval, or safety.
-
----
-
-This page is informational and does not provide legal, financial, or earnings advice. Search engines determine rankings independently; no particular Google position is promised.
-
-Bot Grabber is a third-party service and is not affiliated with Roadie.
