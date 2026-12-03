@@ -30,8 +30,6 @@ Choose a thumbnail to open the corresponding video on YouTube.
 
 Drivers searching for a **Roadie bot app** or **Roadie driver bot** are often looking for ways to keep track of delivery opportunities and evaluate whether an offer fits their schedule. The official Roadie Driver app is the source to use for account access, available offers, and current platform rules.
 
-Third-party tools are not official Roadie features. Research a provider carefully, understand what information it collects, and confirm that its use is allowed before connecting an account or enabling automation.
-
 ## Roadie XD bot and Roadie gig bot
 
 Searches for a **Roadie XD bot** (also written **RoadieXD bot**) or **Roadie gig bot** may refer to tools marketed for monitoring RoadieXD deliveries or other Roadie offers. Product features can change, and no third-party tool can guarantee that a driver will receive, win, or be paid for a gig.
