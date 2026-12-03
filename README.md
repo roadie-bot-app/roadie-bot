@@ -18,9 +18,9 @@ Choose a thumbnail to open the corresponding video on YouTube. Video titles, cla
 
 ### Roadie bot video
 
-[![Watch the Roadie bot video on YouTube](https://img.youtube.com/vi/4HoWY0si-EE/hqdefault.jpg)](https://www.youtube.com/watch?v=4HoWY0si-EE)
+[![Watch the Roadie bot video on YouTube](https://img.youtube.com/vi/PI7M9Z94ADg/hqdefault.jpg)](https://www.youtube.com/watch?v=PI7M9Z94ADg)
 
-[Watch the Roadie bot video on YouTube](https://www.youtube.com/watch?v=4HoWY0si-EE)
+[Watch the Roadie bot video on YouTube](https://www.youtube.com/watch?v=PI7M9Z94ADg)
 
 ### Roadie bot Short
 
