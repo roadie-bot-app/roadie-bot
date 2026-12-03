@@ -36,18 +36,6 @@ Searches for a **Roadie XD bot** (also written **RoadieXD bot**) or **Roadie gig
 
 Review each offer in the official app and make your own decision about its pay, distance, timing, and delivery requirements.
 
-## “Grab my gig” and gig bot searches
-
-People also search for phrases like **grab my gig** and **gig bot** when comparing delivery-offer tools. These phrases do not identify an official Roadie service. Treat claims about automatic acceptance, guaranteed earnings, or account safety with caution, and verify any provider independently.
-
-## Safer ways to find delivery offers
-
-- Use the official Roadie Driver app and follow its current terms.
-- Compare the offer details and trip requirements before accepting.
-- Protect your login credentials and payment information.
-- Avoid location spoofing and tools that require sharing your password.
-- Contact Roadie support for questions about account status or platform policies.
-
 ## Frequently asked questions
 
 ### Is a Roadie bot an official Roadie app?
