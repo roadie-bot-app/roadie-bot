@@ -12,7 +12,7 @@ For current product details from the provider, visit [Roadie Bot](https://botgra
 
 ## Related Roadie bot videos
 
-Choose a thumbnail to open the corresponding video on YouTube. Video titles, claims, and availability are controlled by their uploaders; review each video and Roadie's current policies independently.
+Choose a thumbnail to open the corresponding video on YouTube.
 
 ### Roadie bot video
 
