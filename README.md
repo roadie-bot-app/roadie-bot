@@ -10,6 +10,24 @@ Searching for a **roadie bot**, **roadie bot app**, or **roadie driver bot**? Th
 
 Before using any roadie gig bot, check Roadie’s current terms and policies. Automated access or offer submission may be prohibited and could put an account at risk. Never share your Roadie password with an untrusted service or use location spoofing.
 
+## Related Roadie bot videos
+
+Choose a thumbnail to open the corresponding video on YouTube. Video titles, claims, and availability are controlled by their uploaders; review each video and Roadie's current policies independently.
+
+### Roadie bot video
+
+[![Watch the Roadie bot video on YouTube](https://img.youtube.com/vi/4HoWY0si-EE/hqdefault.jpg)](https://www.youtube.com/watch?v=4HoWY0si-EE)
+
+[Watch the Roadie bot video on YouTube](https://www.youtube.com/watch?v=4HoWY0si-EE)
+
+### Roadie bot Short
+
+[![Watch the Roadie bot Short on YouTube](https://img.youtube.com/vi/oxbf_skziIs/hqdefault.jpg)](https://www.youtube.com/shorts/oxbf_skziIs)
+
+[Watch the Roadie bot Short on YouTube](https://www.youtube.com/shorts/oxbf_skziIs)
+
+These links help readers discover related material but do not guarantee search rankings or transfer a guaranteed amount of ranking value to a video.
+
 ## Roadie bot app and Roadie driver bot
 
 Drivers searching for a **Roadie bot app** or **Roadie driver bot** are often looking for ways to keep track of delivery opportunities and evaluate whether an offer fits their schedule. The official Roadie Driver app is the source to use for account access, available offers, and current platform rules.
@@ -25,15 +43,6 @@ Review each offer in the official app and make your own decision about its pay, 
 ## “Grab my gig” and gig bot searches
 
 People also search for phrases like **grab my gig** and **gig bot** when comparing delivery-offer tools. These phrases do not identify an official Roadie service. Treat claims about automatic acceptance, guaranteed earnings, or account safety with caution, and verify any provider independently.
-
-## Related Roadie bot videos
-
-These related YouTube links were supplied for this guide. Video titles, claims, and availability are controlled by their uploaders; review each video and Roadie's current policies independently.
-
-- [Roadie bot video on YouTube](https://www.youtube.com/watch?v=4HoWY0si-EE)
-- [Roadie bot Short on YouTube](https://www.youtube.com/shorts/oxbf_skziIs)
-
-These links help readers discover related material but do not guarantee search rankings or transfer a guaranteed amount of ranking value to a video.
 
 ## Safer ways to find delivery offers
 
