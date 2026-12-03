@@ -16,9 +16,9 @@ Drivers searching for a **Roadie bot app** or **Roadie driver bot** are often lo
 
 Third-party tools are not official Roadie features. Research a provider carefully, understand what information it collects, and confirm that its use is allowed before connecting an account or enabling automation.
 
-## RoadieXD bot and Roadie gig bot
+## Roadie XD bot and Roadie gig bot
 
-Searches for a **RoadieXD bot** or **Roadie gig bot** may refer to tools marketed for monitoring RoadieXD deliveries or other Roadie offers. Product features can change, and no third-party tool can guarantee that a driver will receive, win, or be paid for a gig.
+Searches for a **Roadie XD bot** (also written **RoadieXD bot**) or **Roadie gig bot** may refer to tools marketed for monitoring RoadieXD deliveries or other Roadie offers. Product features can change, and no third-party tool can guarantee that a driver will receive, win, or be paid for a gig.
 
 Review each offer in the official app and make your own decision about its pay, distance, timing, and delivery requirements.
 
