@@ -26,8 +26,6 @@ Choose a thumbnail to open the corresponding video on YouTube.
 
 [Watch the Roadie bot Short on YouTube](https://www.youtube.com/shorts/oxbf_skziIs)
 
-These links help readers discover related material but do not guarantee search rankings or transfer a guaranteed amount of ranking value to a video.
-
 ## Roadie bot app and Roadie driver bot
 
 Drivers searching for a **Roadie bot app** or **Roadie driver bot** are often looking for ways to keep track of delivery opportunities and evaluate whether an offer fits their schedule. The official Roadie Driver app is the source to use for account access, available offers, and current platform rules.
