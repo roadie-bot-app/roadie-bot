@@ -26,6 +26,15 @@ Review each offer in the official app and make your own decision about its pay, 
 
 People also search for phrases like **grab my gig** and **gig bot** when comparing delivery-offer tools. These phrases do not identify an official Roadie service. Treat claims about automatic acceptance, guaranteed earnings, or account safety with caution, and verify any provider independently.
 
+## Related Roadie bot videos
+
+These related YouTube links were supplied for this guide. Video titles, claims, and availability are controlled by their uploaders; review each video and Roadie's current policies independently.
+
+- [Roadie bot video on YouTube](https://www.youtube.com/watch?v=4HoWY0si-EE)
+- [Roadie bot Short on YouTube](https://www.youtube.com/shorts/oxbf_skziIs)
+
+These links help readers discover related material but do not guarantee search rankings or transfer a guaranteed amount of ranking value to a video.
+
 ## Safer ways to find delivery offers
 
 - Use the official Roadie Driver app and follow its current terms.
